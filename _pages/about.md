@@ -31,8 +31,8 @@ You can reach me at [jm3743@georgetown.edu](mailto:jm3743@georgetown.edu).
 
 ## Publications
 ### 2026
-Michael Zhou, Markus Frohmann, **Junghyun Min**.
-[Better boundary prediction does not guarantee better structural representation](https://openreview.net/forum?id=B5tnJjLAum).
+Michael Zhou, Markus Frohmann, **Junghyun Min**, En-Shiun Annie Lee.
+[Better boundary prediction does not guarantee better structural representation](https://arxiv.org/abs/2611.15971).
 LP4FM at NeurIPS 2026.
 
 **Junghyun Min**, Alex Warstadt, Tamar I. Regev, Tiago Pimentel, Ethan Gotlieb Wilcox.

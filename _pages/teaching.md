@@ -9,12 +9,18 @@ redirect_from:
 An outline of my teaching (assistant) experiences. 
 
 ## 2026
-Teaching assistant for Computational Language Processing (LING 1000), Georgetown University. Instructor: Nadja Tadic
+Teaching assistant for Introduction to Language (LING 1000), Georgetown University. Instructor: Nadja Tadic
+
+Guest lecturer, "Computational Linguistics and Corpora" at Introduction to Langauge.
 
 Teaching assistant for Empirical Methods in NLP (COSC5402), Georgetown University. Instructor: Nathan Schneider
 
+Guest lecturer, "Lexical Semantics" at Empirical Methods in NLP.
+
 ## 2025
 Teaching assistant for Introduction to Language (LING1000), Georgetown University. Instructor: Paul Portner
+
+Guest lecturer, "Morphology" at Introduction to Language.
 
 Course assistant for Computer Science Project (CSC494), University of Toronto. Instructor: Annie En-Shiun Lee
 

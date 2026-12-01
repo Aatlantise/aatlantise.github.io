@@ -7,7 +7,7 @@ redirect_from:
   - /other
 ---
 
-Technical reports, preprints, and projects outside of linguistics.
+Invited talks, interviews, technical reports, preprints, and projects outside of linguistics.
 
 ## 2026
 **Junghyun Min**, Mohamed Trabelsi.
@@ -17,6 +17,11 @@ Non-archival poster presentation, AutoMLR at NeurIPS 2026.
 **Junghyun Min**, York Hay Ng, Sophia Chan, Laurian Li, Peixuan Ji, Helena Shunhua Zhao, Man Ut Ian, Annie En-Shiun Lee.
 CantoNLU: A benchmark for Cantonese Natural Language Understanding.
 Non-archival poster presentation, MRL at EMNLP 2026.
+
+**Junghyun Min**.
+Multi-channel processing in language models.
+Invited Talk at the Lab for Intelligent Network and Computation (PI: Tian Lan)
+at the Department of Electrical and Computer Engineering, George Washington University.
 
 **Junghyun Min**.
 Language modeling via next feature prediction.
@@ -31,7 +36,7 @@ Syntactic Information Content in Word Duration and Pause.
 Non-archival poster presentation, SCiL at ACL 2026.
 
 **Junghyun Min**, Ethan Wilcox.
-[Syntactic Information Content in Word Duration and Pause](../files/syntactic-min-2026.pdf).
+Syntactic Information Content in Word Duration and Pause.
 Non-archival poster presentation at MASC-ALL 2026.
 
 **Junghyun Min**, Emma Thronson, Lillian Ehrhart, Kohei Kajikawa, Lanni Bu.
@@ -39,7 +44,7 @@ Non-archival poster presentation at MASC-ALL 2026.
 Non-archival poster presentation at MASC-ALL 2026.
 
 Michael Zhou, Markus Frohmann, **Junghyun Min**.
-[Punctuation Restoration for Linguistic Structure Learning](../files/punctuation-zhou-2026.pdf).
+Punctuation Restoration for Linguistic Structure Learning.
 Non-archival poster presentation at MASC-ALL 2026.
 
 ## 2025
