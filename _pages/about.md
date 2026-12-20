@@ -11,8 +11,8 @@ Welcome to my page!
 I'm a PhD Student at the Linguistics Department at Georgetown University,
 advised by [Ethan Wilcox](https://wilcoxeg.github.io/).
 Broadly, my research explores how AI systems and linguistic theories can advance each other. I am specifically interested in:
-* how theories in acquisition and cognition can accelerate emergence towards sample- and compute-efficient pre- and post-training
-* stronger multi-modal grounding in VLMs and SLMs and what they tell us about multi-channel processing
+* how theories in acquisition and cognition can accelerate emergence towards more efficient training
+* reliable multi-modal grounding in VLMs and SLMs and what they tell us about multi-channel processing
 * human-aligned judgment and reasoning in LLMs and task-oriented agents
 
 Before coming to Georgetown, I was an NLP engineer at NCSOFT, where I worked on NLU and information extraction.
@@ -36,7 +36,7 @@ Michael Zhou, Markus Frohmann, **Junghyun Min**, En-Shiun Annie Lee.
 LP4FM at NeurIPS 2026.
 
 **Junghyun Min**, Alex Warstadt, Tamar I. Regev, Tiago Pimentel, Ethan Gotlieb Wilcox.
-[Using Prosody to Predict Syntactic Structure](https://aclanthology.org/2026.emnlp-main.1761/.
+[Using Prosody to Predict Syntactic Structure](https://aclanthology.org/2026.emnlp-main.1761/).
 EMNLP 2026. [Video presentation](https://georgetown1-my.sharepoint.com/personal/jm3743_georgetown_edu/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjm3743%5Fgeorgetown%5Fedu%2FDocuments%2FResearch%2Fsyntax%2Dprosody%2Dinterface%2Fmin%2D2026%2Dusing%2Emp4&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E58b28675%2D563d%2D4aa1%2D871b%2D5f3a427db6f8).
 
 Abhishek Purushothama*, **Junghyun Min**\*, Brandon Waldon, Nathan Schneider. 
